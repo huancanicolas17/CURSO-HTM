@@ -1,0 +1,214 @@
+
+/* -------------------- ESTILOS GENERALES -------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-size: 30px;
+    color: #263b50;
+}
+
+.enviar-derecha {
+    margin-left: auto;
+}
+
+li {
+    list-style: none;
+}
+
+body {
+    background-color: #f4f6f9;
+}
+
+/* -------------------- BARRA DE NAVEGACION -------------------- */
+
+#navegador {
+    width: 100%;
+    background-color: #243b55;
+    padding: 18px 0;
+}
+
+nav {
+    max-width: 1150px;
+    margin: auto;
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+nav li {
+    background-color: #426783;
+    padding: 8px 12px;
+    min-height: 34px;
+    border-radius: 5px;
+}
+
+nav li.menu {
+    margin-right: 5px;
+    transition: background-color 0.3s;
+}
+
+nav li.menu:hover {
+    cursor: pointer;
+    background-color: #6fa3c8;
+}
+
+/* -------------------- AREA PRINCIPAL -------------------- */
+
+#contenedor {
+    max-width: 1150px;
+    margin: 30px auto;
+    display: flex;
+    gap: 15px;
+}
+
+#contenedor #contenedorInterno {
+    background-color: #ffffff;
+    flex-grow: 1;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+#contenedor aside {
+    background-color: #dce7ef;
+    width: 300px;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+/* -------------------- ARTICULOS RELACIONADOS -------------------- */
+
+.articuloRelacionado {
+    width: 280px;
+    margin: 0 auto 10px;
+    background-color: #287ca5;
+    padding: 12px;
+    color: white;
+    border-radius: 5px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.articuloRelacionado:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 10px #999999;
+}
+
+/* -------------------- CATEGORIAS -------------------- */
+
+.categorias {
+    background-color: #edf2f7;
+    padding: 12px;
+    margin-bottom: 12px;
+    display: flex;
+    border-bottom: 2px solid #b8c9d8;
+    border-radius: 3px;
+}
+
+#contenedorInterno article img {
+    margin-bottom: 12px;
+}
+
+/* -------------------- NAVEGACION DE PUBLICACIONES -------------------- */
+
+#contenedorInterno .navPost {
+    display: flex;
+    margin-top: 25px;
+    text-align: center;
+    border-top: 2px solid #dce3e9;
+}
+
+.navPost div {
+    flex-grow: 1;
+    padding: 12px;
+}
+
+/* -------------------- PIE DE PAGINA -------------------- */
+
+section.footer {
+    background-color: #243b55;
+    min-height: 100px;
+    color: white;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1150px;
+    margin: auto;
+    padding: 25px 0;
+}
+
+/* -------------------- TABLET -------------------- */
+
+@media (max-width: 768px) {
+
+    #contenedor {
+        flex-direction: column;
+        margin-bottom: 0;
+        padding: 0 10px;
+    }
+
+    #contenedor aside {
+        width: 100%;
+        padding: 15px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 10px;
+        background-color: #dce7ef;
+    }
+
+    .articuloRelacionado {
+        width: 47%;
+    }
+
+    nav,
+    footer {
+        max-width: 95%;
+    }
+
+    nav li.menu {
+        padding-bottom: 12px;
+    }
+}
+
+/* -------------------- CELULARES -------------------- */
+
+@media (max-width: 380px) {
+
+    nav ul {
+        max-width: 95%;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        margin: auto;
+        margin-bottom: 12px;
+    }
+
+    nav li.menu {
+        margin-left: 5px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        padding-bottom: 15px;
+        background-color: #243b55;
+        gap: 10px;
+    }
+
+    .articuloRelacionado {
+        width: 100%;
+    }
+}
