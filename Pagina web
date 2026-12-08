@@ -207,7 +207,6 @@ footer {
         background-color: #243b55;
         gap: 10px;
     }
-
     .articuloRelacionado {
         width: 100%;
     }
