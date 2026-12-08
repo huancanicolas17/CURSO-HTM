@@ -1,0 +1,313 @@
+
+/* ------------------------- ESTILOS GENERALES ------------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-weight: 400;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-size: 58px;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 28px;
+}
+
+h3 {
+    font-size: 17px;
+}
+
+section {
+    background-color: #101820;
+    border-bottom: 6px solid #263746;
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+section div.contenido {
+    max-width: 1100px;
+    width: 95%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.restaurar {
+    clear: both;
+}
+
+/* ------------------------- FONDO PRINCIPAL ------------------------- */
+
+html,
+body,
+.cover {
+    height: 100%;
+}
+
+.cover {
+    background-image: url(../img/fondo.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+section.cabecera {
+    background: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.85),
+        rgba(0, 0, 0, 0.1) 55%,
+        rgba(0, 0, 0, 0.85)
+    );
+}
+
+nav {
+    margin: 0 45px;
+    padding-top: 30px;
+}
+
+div.logo {
+    float: left;
+}
+
+/* ------------------------- INICIO DE SESION ------------------------- */
+
+div.login {
+    float: right;
+}
+
+div.login:hover {
+    cursor: pointer;
+}
+
+div.login span {
+    padding: 9px 20px;
+    background-color: #087e8b;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+div.login span:hover {
+    background-color: #05a8b5;
+}
+
+/* ------------------------- PRESENTACION ------------------------- */
+
+.presentacion {
+    text-align: center;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.presentacion input {
+    height: 65px;
+    width: 480px;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    border-radius: 5px 0 0 5px;
+    border: 1px solid #087e8b;
+    padding-left: 15px;
+    color: #222222;
+}
+
+.presentacion span {
+    background-color: #087e8b;
+    padding: 21px;
+    padding-bottom: 22px;
+    font-weight: bold;
+    margin-left: -5px;
+    border: solid #087e8b;
+    border-radius: 0 5px 5px 0;
+}
+
+.presentacion span:hover,
+.contPreguntas span:hover {
+    cursor: pointer;
+    background-color: #05a8b5;
+}
+
+.izquierda {
+    float: left;
+}
+
+.derecha {
+    float: right;
+}
+
+.flotanteTexto {
+    width: 59%;
+}
+
+.flotanteImagen {
+    width: 39%;
+}
+
+.contenido img {
+    width: 100%;
+    height: auto;
+    border: 0;
+    position: relative;
+    z-index: 2;
+}
+
+.contenido h2 {
+    font-weight: bold;
+    font-size: 43px;
+}
+
+.contenido p {
+    font-size: 22px;
+    font-weight: 300;
+}
+
+.tv video {
+    position: absolute;
+    transform: translate(-373px, 68px);
+    width: 313px;
+    z-index: 1;
+}
+
+.disfruta video {
+    position: absolute;
+    transform: translate(-347px, 39px);
+    width: 263px;
+    z-index: 1;
+}
+
+/* ------------------------- TARJETAS ------------------------- */
+
+.tarjetaInt,
+.portada {
+    display: flex;
+    align-items: center;
+}
+
+.tarjetaInt {
+    width: 75%;
+    margin: auto;
+    border: 2px solid #087e8b;
+    padding: 12px;
+    border-radius: 10px;
+    position: relative;
+    z-index: 2;
+    background-color: #101820;
+}
+
+.tarjeta {
+    position: relative;
+    transform: translate(-60px, -35px);
+}
+
+/* ------------------------- PREGUNTAS FRECUENTES ------------------------- */
+
+.preguntas h2 {
+    font-weight: bold;
+    font-size: 34px;
+}
+
+.contPreguntas {
+    max-width: 650px;
+    width: 95%;
+    margin: auto;
+    text-align: center;
+}
+
+.contPreguntas div {
+    text-align: left;
+    font-size: 19px;
+}
+
+.pregunta {
+    background-color: #263746;
+    padding: 12px;
+    margin-bottom: 7px;
+    margin-top: 7px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.pregunta:hover {
+    background-color: #344c60;
+}
+
+.respuesta {
+    background-color: #263746;
+    margin-bottom: 7px;
+    margin-top: 7px;
+}
+
+.pregunta p,
+.respuesta p {
+    padding: 12px;
+    padding-left: 20px;
+}
+
+.respuesta hr {
+    border: 1px solid #344c60;
+}
+
+.pregunta:hover .respuesta {
+    max-height: 1000px;
+}
+
+.respuesta {
+    max-height: 0;
+    overflow: hidden;
+    transition: all 1s;
+}
+
+.contPreguntas input {
+    height: 58px;
+    width: 465px;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    border-radius: 5px 0 0 5px;
+    border: 1px solid #087e8b;
+    padding-left: 12px;
+    color: #222222;
+}
+
+.contPreguntas span {
+    background-color: #087e8b;
+    padding: 17px;
+    padding-bottom: 19px;
+    font-weight: bold;
+    margin-left: -5px;
+    border: solid #087e8b;
+    border-radius: 0 5px 5px 0;
+}
+
+.contPreguntas h3 {
+    font-size: 16px;
+}
+
+/* ------------------------- PIE DE PAGINA ------------------------- */
+
+.pieContenido {
+    max-width: 1100px;
+    width: 95%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+}
+
+.pie p {
+    padding: 8px;
+}
+
+.pie .espacio {
+    width: 100px;
+}
